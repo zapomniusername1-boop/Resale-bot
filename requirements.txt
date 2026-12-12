@@ -1,1 +1,4 @@
-
+fastapi
+uvicorn
+aiogram>=3.13.0
+aiosqlite
